@@ -1,0 +1,33 @@
+
+
+
+.PaginadoContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 7px
+}
+
+.paginaActual.paginaActual{
+    color: black;
+    cursor: default;
+
+}
+.paginaContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: white;
+    color: blue;
+    cursor: pointer;
+    transition: 1s;
+}
+
+.arroeContainer:hover{
+    transform:  scale(1,2);
+}

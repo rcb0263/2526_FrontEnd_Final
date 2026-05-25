@@ -1,0 +1,32 @@
+.paginaPersonaje{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    button{
+        align-self: flex-end;
+        width: auto;
+        padding: 5px;
+        border-radius: 10px;
+
+    };
+    button:hover{
+        cursor: pointer;
+        background-color: lightgray;
+    }
+}
+.infoContainer{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    gap: 5px;
+    border-style: solid;
+    border-color: aqua;
+    border-width: 3px;
+    border-radius: 12px;
+    min-width: 500px;
+    padding: 15px;
+    img{
+            border-radius: 15px;
+    }
+}

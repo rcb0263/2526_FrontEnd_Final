@@ -1,0 +1,20 @@
+.infoFicha{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    gap: 5px;
+    border-style: solid;
+    border-color: lightgray;
+    border-width: 3px;
+    border-radius: 12px;
+    width: 400px;
+    max-width: 100%;
+    padding: 15px;
+    img{
+            border-radius: 15px;
+    }
+}
+.infoFicha:hover{
+    cursor: pointer;
+    background-color: lightgray;
+}
