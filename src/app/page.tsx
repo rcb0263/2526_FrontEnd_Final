@@ -17,7 +17,7 @@ export const Page = () => {
 
     const fetchCharacters = () => {
       try{
-        api.get(`/character?page=${page}&name=${finalInput}`).then((e) => {
+        api.get(`/character?page=${page}&name=${finalInput}&status=${estado}&gender=${genero}`).then((e) => {
             const { data }: { data: InfoT } = e;
             setPagina(data);
             const chars:CharacterT[] = data.results.filter(char=>
