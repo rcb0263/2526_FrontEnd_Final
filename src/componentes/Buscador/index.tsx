@@ -1,5 +1,5 @@
 import { useState } from "react";
-
+import './style.css'
 
 type Params = {
     setFinalText: React.Dispatch<React.SetStateAction<string>>
@@ -10,7 +10,7 @@ const Buscador = ({setFinalText}:Params ) => {
 
     const [inputText, setInputText] = useState("")
     return(
-        <div className="Buscador">
+        <div className="BuscadorContainer">
             <input 
                 value={inputText}
                 onChange={e=>setInputText(e.target.value)}

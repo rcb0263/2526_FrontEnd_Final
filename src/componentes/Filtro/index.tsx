@@ -1,5 +1,5 @@
 import { useState } from "react";
-
+import './style.css'
 
 type Params = {
     estado: string
@@ -11,17 +11,17 @@ type Params = {
 
 const Filtro = ({setEstado,setGenero,estado,genero}:Params ) => {
     return(
-        <div className="Buscador">
+        <div className="FiltroContainer">
 
             <button onClick={()=>{
                 estado=='Dead'?setEstado('Alive'):estado=='Alive'? setEstado('unknown'):setEstado('Dead')
-            }}>estado: {estado}</button>
+            }}><h3>{estado}</h3></button>
             <button onClick={()=>{
                 genero=='Female'?setGenero('Male'):
                 genero=='Male'? setGenero('Genderless'):
                 genero=='Genderless'? setGenero('unknown'):
                 setGenero('Female')
-            }}>genero: {genero}</button>
+            }}><h3>{genero}</h3></button>
         </div>
     )
 }

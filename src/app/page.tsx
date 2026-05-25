@@ -12,8 +12,8 @@ export const Page = () => {
     const [personajes, setPersonajes] = useState<CharacterT[]|null>(null)
     const [page,  setPage] = useState<number>(1)
     const [finalInput, setFinalInput]= useState<string>('');
-    const [estado,  setEstado] = useState<"Dead" | "Alive" | "unknown">('unknown')
-    const [genero,  setGenero] = useState<"Female" | "Male" | "Genderless" | "unknown">('unknown')
+    const [estado,  setEstado] = useState<"Dead" | "Alive" | "unknown">('Alive')
+    const [genero,  setGenero] = useState<"Female" | "Male" | "Genderless" | "unknown">('Male')
 
     const fetchCharacters = () => {
       try{

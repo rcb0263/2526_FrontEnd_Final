@@ -1,0 +1,15 @@
+.FiltroContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 30%;
+    gap: 0px;
+
+    button{
+        height: 30px;
+        padding: 5px;
+        min-width: 100px;
+        width:fit-content;
+    };
+}

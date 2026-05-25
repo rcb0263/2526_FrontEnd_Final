@@ -1,0 +1,15 @@
+.BuscadorContainer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 35%;
+    input, button{
+        height: 30px;
+        padding: 5px;
+    }
+    input{
+        width: 80%
+    }
+    gap: 0px
+}
